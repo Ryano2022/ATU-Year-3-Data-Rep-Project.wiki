@@ -1,0 +1,1 @@
+This page is almost identical to the add page except it allows you to edit an existing entry in your collection.
