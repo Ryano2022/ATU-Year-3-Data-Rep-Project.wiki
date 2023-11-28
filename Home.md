@@ -1,1 +1,1 @@
-Welcome to the ATU-Year-3-Data-Rep-Project wiki!
+The home page gives the user some instructions on how to navigate the website.
