@@ -1,0 +1,1 @@
+This page allows you to add to your collection by submitting a title, director and a URL to a cover (usually a film poster). 
