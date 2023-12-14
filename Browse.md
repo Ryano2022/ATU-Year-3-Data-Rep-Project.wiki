@@ -9,7 +9,6 @@ The browse page allows you to:
 
 * Search the collection for any films you may have entered already.
 ![image](https://github.com/Ryano2022/ATU-Year-3-Data-Rep-Project/assets/101425132/0ad2ba2d-d1a2-466f-bc30-a56c0827b629)
-![image](https://github.com/Ryano2022/ATU-Year-3-Data-Rep-Project/assets/101425132/ad5d43c6-4c3f-4ea3-9a85-6cf057e42f39)
 
 
 
